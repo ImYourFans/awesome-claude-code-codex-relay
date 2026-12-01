@@ -290,5 +290,30 @@
       "https://api.lingyaai.cn/modellist/"
     ],
     "verified_at": "2026-10-29"
+  },
+  {
+    "id": "linkagi",
+    "name": "LinkAGI",
+    "website": "https://api.linktoagi.com",
+    "anthropic_base": "https://api.linktoagi.com",
+    "openai_base": "https://api.linktoagi.com",
+    "claude_code_doc": "https://docs.linktoagi.com/claude-code-api.html",
+    "codex_doc": "https://docs.linktoagi.com/codex-api.html",
+    "payments": [],
+    "payments_en": [],
+    "pricing_url": "https://api.linktoagi.com/pricing",
+    "registration": "open",
+    "claude_models_claimed": [],
+    "openai_models_claimed": [],
+    "notes": "人民币按量计费；Codex 使用 Responses 协议和 /v1 地址；Claude Code 使用根地址；令牌需选择对应分组，Max 分组区分仅限 Claude Code 与可外接渠道",
+    "notes_en": "CNY pay-as-you-go; Codex uses Responses with a /v1 base URL; Claude Code uses the root URL; tokens select a group, with separate Claude Code-only and externally usable Max groups",
+    "sources": [
+      "https://docs.linktoagi.com/codex-api.html",
+      "https://docs.linktoagi.com/claude-code-api.html",
+      "https://api.linktoagi.com/pricing",
+      "https://api.linktoagi.com/api/pricing",
+      "https://api.linktoagi.com/api/status"
+    ],
+    "verified_at": "2026-12-01"
   }
 ]
