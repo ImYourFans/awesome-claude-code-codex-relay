@@ -290,5 +290,44 @@
       "https://api.lingyaai.cn/modellist/"
     ],
     "verified_at": "2026-10-29"
+  },
+  {
+    "id": "xawd-relay",
+    "name": "XAWD Relay (MiniMax)",
+    "website": "https://relay.xawd.my.id",
+    "anthropic_base": "https://relay.xawd.my.id",
+    "openai_base": "https://relay.xawd.my.id",
+    "claude_code_doc": "https://relay.xawd.my.id/BUYER_API.md",
+    "codex_doc": "https://relay.xawd.my.id/BUYER_API.md",
+    "payments": [
+      "QRIS",
+      "银行转账"
+    ],
+    "payments_en": [
+      "QRIS",
+      "bank transfer"
+    ],
+    "pricing_url": "https://relay.xawd.my.id/pricing.json",
+    "registration": "open",
+    "claude_models_claimed": [
+      "MiniMax-M3.1-Flash",
+      "MiniMax-M2.7"
+    ],
+    "openai_models_claimed": [
+      "MiniMax-M3.1-Flash",
+      "MiniMax-M2.7"
+    ],
+    "probe_models": {
+      "anthropic": "MiniMax-M3.1-Flash",
+      "openai": "MiniMax-M3.1-Flash"
+    },
+    "notes": "OpenAI 与 Anthropic 两种兼容端点（/v1/chat/completions、/v1/messages），支持 function calling 与流式；预付 QRIS 或银行转账，确认到账后发 key；上游为 MiniMax 官方账号池，输出单价约为官方 list 的 0.30x-0.45x（2026-12-17 核对）",
+    "notes_en": "Both OpenAI and Anthropic compatible endpoints (/v1/chat/completions, /v1/messages), function calling and streaming supported; prepaid by QRIS or bank transfer, key issued after payment confirmation; upstream is a pool of official MiniMax accounts, output price is about 0.30x-0.45x of official list (checked 2026-12-17)",
+    "sources": [
+      "https://relay.xawd.my.id/BUYER_API.md",
+      "https://relay.xawd.my.id/pricing.json",
+      "https://relay.xawd.my.id/"
+    ],
+    "verified_at": "2026-12-17"
   }
 ]
