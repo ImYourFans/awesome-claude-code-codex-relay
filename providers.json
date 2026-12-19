@@ -290,5 +290,29 @@
       "https://api.lingyaai.cn/modellist/"
     ],
     "verified_at": "2026-10-29"
+  },
+  {
+    "id": "mixai",
+    "name": "MixAI",
+    "website": "https://imixai.xyz",
+    "anthropic_base": "https://imixai.xyz",
+    "openai_base": "https://imixai.xyz",
+    "claude_code_doc": "https://docs.newapi.pro/zh/docs/apps/claude-code",
+    "codex_doc": null,
+    "payments": [],
+    "payments_en": [],
+    "pricing_url": "https://imixai.xyz/pricing",
+    "registration": "open",
+    "claude_models_claimed": ["claude-sonnet-4-5"],
+    "openai_models_claimed": ["gpt-5.4"],
+    "notes": "公开目录逐个模型列出接口格式和计费分组。Claude Code 链接指向站点引用的 New API 通用文档",
+    "notes_en": "The catalog lists endpoint formats and billing groups by model. The site links to the general New API guide for Claude Code.",
+    "sources": [
+      "https://imixai.xyz/",
+      "https://imixai.xyz/api/status",
+      "https://imixai.xyz/pricing",
+      "https://imixai.xyz/api/pricing"
+    ],
+    "verified_at": "2026-12-20"
   }
 ]
