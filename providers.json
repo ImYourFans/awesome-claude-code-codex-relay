@@ -290,5 +290,27 @@
       "https://api.lingyaai.cn/modellist/"
     ],
     "verified_at": "2026-10-29"
+  },
+  {
+    "id": "vooqi",
+    "name": "伍六七API",
+    "website": "https://vooqi.xyz",
+    "anthropic_base": "https://vooqi.xyz",
+    "openai_base": "https://vooqi.xyz",
+    "claude_code_doc": "https://vooqi.xyz/docs/#claude-code",
+    "codex_doc": "https://vooqi.xyz/docs/#codex",
+    "payments": [],
+    "payments_en": [],
+    "pricing_url": null,
+    "registration": "unknown",
+    "claude_models_claimed": [],
+    "openai_models_claimed": [],
+    "notes": "官方文档要求 Claude Code 使用 Claude 分组密钥，Codex 使用 GPT 分组和 Responses 接口；一个密钥绑定一个分组。",
+    "notes_en": "The docs require a Claude-group key for Claude Code and a GPT-group key with the Responses API for Codex; each key is bound to one group.",
+    "sources": [
+      "https://vooqi.xyz/docs/",
+      "https://vooqi.xyz/docs/guide.md"
+    ],
+    "verified_at": "2026-12-25"
   }
 ]
